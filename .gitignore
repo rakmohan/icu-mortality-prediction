@@ -1,0 +1,36 @@
+# ── MIMIC-III data — NOT to be redistributed (PhysioNet data use agreement) ──
+data/
+data-adv/
+
+# ── Private / submitted / working folders ────────────────────────────────────
+notebooks/
+submitted/
+docs/
+
+# ── Model outputs and generated files ────────────────────────────────────────
+outputs/
+*.pptx
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Credentials ───────────────────────────────────────────────────────────────
+.env
+*.pem
+*.key
